@@ -6,22 +6,22 @@
 # Features
 # 特征
 
-1. **Support Multithreading**: Faster verification with multithreading.
+1. **Support Multithreading**: Faster verification with multithreading
 
    **支持多线程**：通过多线程更快地进行验证。
-2. **Fast Checking**: Quickly checks emails in your list.
+2. **Fast Checking**: Quickly checks emails in your list
 
    **快速检查**：快速检查列表中的电子邮件。
-3. **No Proxy Needed**: No need for proxy configurations.
+3. **No Proxy Needed**: No need for proxy configurations
 
    **无需代理**：无需代理配置。
-4. **No Captcha Issue**: Handles verification without captcha problems.
+4. **No Captcha Issue**: Handles verification without captcha problems
 
    **无验证码问题**：在没有验证码问题的情况下处理验证。
-5. **Unlimited Checking**: Perform an unlimited number of checks.
+5. **Unlimited Checking**: Perform an unlimited number of checks
 
    **无限制检查**：执行无限数量的检查。
-6. **Accurate Results**: Ensures precise verification.
+6. **Accurate Results**: Ensures precise verification
 
    **准确的结果**：确保精确验证。
 7. **No Third-Party API Key Required** : Everything runs on our own infrastructure—no external services, no extra setup, no hidden dependencies.
